@@ -1,3 +1,4 @@
-import './style.css';
+import { GithubProfileCard } from './components/UserCard.js';
+import { searchUsers } from './api/endpoints.js';
 
-console.log('GitHub Explorer');
+GithubProfileCard(searchUsers);
